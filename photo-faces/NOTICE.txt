@@ -1,0 +1,32 @@
+MediaPipe BlazeFace short-range, float16, revision 1
+V. Bazarevsky et al., Google. BlazeFace: Sub-millisecond Neural Face Detection
+on Mobile GPUs, CVPR Workshop on Computer Vision for Augmented and Virtual Reality,
+2019. https://arxiv.org/abs/1907.05047
+
+Licensed under the Apache License, Version 2.0. See LICENSE.txt.
+Model card: https://storage.googleapis.com/mediapipe-assets/MediaPipe%20BlazeFace%20Model%20Card%20(Short%20Range).pdf
+Original face.tflite: https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite
+
+Modified for OnlyDrunk: blaze-v1.bin contains the original convolution kernels
+and biases, in execution order. FlatBuffer metadata and operators were removed.
+SHA-256: 8d9dd1abc34f3fc4170b0b99a9e10af97600bface36239de7539a88a0ae9aa09
+
+Reproduce the conversion using Python, tflite 2.18.0 and numpy:
+
+import pathlib,hashlib,tflite
+data=pathlib.Path('face.tflite').read_bytes()
+assert hashlib.sha256(data).hexdigest() == 'b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f'
+model=tflite.Model.GetRootAsModel(data,0)
+graph=model.Subgraphs(0)
+weights={}
+with open('blaze-v1.bin','wb') as out:
+    for i in range(graph.OperatorsLength()):
+        op=graph.Operators(i)
+        code=model.OperatorCodes(op.OpcodeIndex()).BuiltinCode()
+        if code==tflite.BuiltinOperator.DEQUANTIZE:
+            tensor=graph.Tensors(op.Inputs(0))
+            assert tensor.Type()==tflite.TensorType.FLOAT16
+            weights[op.Outputs(0)]=model.Buffers(tensor.Buffer()).DataAsNumpy().tobytes()
+        if code in [tflite.BuiltinOperator.CONV_2D,tflite.BuiltinOperator.DEPTHWISE_CONV_2D]:
+            out.write(weights[op.Inputs(1)])
+            out.write(weights[op.Inputs(2)])
