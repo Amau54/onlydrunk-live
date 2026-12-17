@@ -1,0 +1,42 @@
+MediaPipe Selfie Segmenter (square), float16, revision 1
+Google, licensed under the Apache License, Version 2.0. See LICENSE.txt.
+https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter
+https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Selfie-Square
+
+Original selfie.tflite
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/1/selfie_segmenter.tflite
+SHA-256: 191ac9529ae506ee0beefa6b2c945a172dab9d07d1e802a290a4e4038226658b
+
+Modified for OnlyDrunk: selfie-v1.bin contains the original convolution kernels
+and biases reordered for SIMD inference. FlatBuffer metadata and operators were
+removed. The custom inference code in segment.c and segmenter.js refines the
+edges of the resulting mask locally.
+SHA-256: 16996746a8023dda6bb99b7a4c0aa0863365896fb5fb4c884b544f70e9c79a66
+
+Reproduce the conversion using Python, tflite 2.18.0 and numpy:
+
+import hashlib, pathlib, numpy, tflite
+data = pathlib.Path('selfie.tflite').read_bytes()
+assert hashlib.sha256(data).hexdigest() == '191ac9529ae506ee0beefa6b2c945a172dab9d07d1e802a290a4e4038226658b'
+model = tflite.Model.GetRootAsModel(data, 0)
+graph = model.Subgraphs(0)
+weights = {}
+op = tflite.BuiltinOperator
+with open('selfie-v1.bin','wb') as out:
+    for i in range(graph.OperatorsLength()):
+        node = graph.Operators(i)
+        code = model.OperatorCodes(node.OpcodeIndex()).BuiltinCode()
+        if code == op.DEQUANTIZE:
+            t = graph.Tensors(node.Inputs(0))
+            assert t.Type() == tflite.TensorType.FLOAT16
+            values = model.Buffers(t.Buffer()).DataAsNumpy().view('<f2')
+            weights[node.Outputs(0)] = values.reshape(t.ShapeAsNumpy())
+        if code in [op.CONV_2D,op.DEPTHWISE_CONV_2D,op.CUSTOM]:
+            kernel, bias = weights[node.Inputs(1)], weights[node.Inputs(2)]
+            if code == op.CONV_2D:
+                kernel = kernel.reshape((len(bias),-1)).T
+            if code == op.CUSTOM:
+                assert model.OperatorCodes(node.OpcodeIndex()).CustomCode() == b'Convolution2DTransposeBias'
+                kernel = kernel.reshape((4,16)).T
+            out.write(kernel.tobytes())
+            out.write(bias.tobytes())
