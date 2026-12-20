@@ -1,0 +1,4 @@
+const s={traffic:{title:"Trafiquant",hint:"Tu distribues ta mise"},arrest:{title:"Arrestation",hint:"Tu bois ta mise"},razzia:{title:"Razzia",hint:"Chacun boit sa mise"}},p=Object.keys(s);function b(n,i=!0){return`${n.amount} gorgée${n.amount==="1"?"":"s"}${i&&n.water?" d’eau":""}`}function z(n,i){var m;const{kind:r}=i,a=n.filter(t=>i.kind==="razzia"||i.player===t.name),c=n.filter(t=>!a.includes(t)),e=r==="traffic",o=e&&((m=a[0])==null?void 0:m.amount)==="1",u=e?"distribue":"boit",l=o?"ou":"et",f=c.map(t=>t.name+(t.water&&e?" (eau)":"")).join(` ${l} `),$=a.map(t=>`${t.name} ${u} ${b(t,!e)}.`),d=e?`
+${o?"À donner à":"À répartir entre"} ${f}.`:"";return{kind:r,title:s[r].title,affected:a,others:c,give:e,single:o,action:u,join:l,publicText:`${s[r].title}
+${$.join(`
+`)}${d}`}}export{z as d,s as m,b as q,p as r};
