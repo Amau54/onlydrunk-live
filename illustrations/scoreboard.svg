@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="90" viewBox="0 0 100 90">
+  <defs>
+    <linearGradient id="frame" x2=".2" y2="1">
+      <stop stop-color="#b39187"/><stop offset=".35" stop-color="#785154"/><stop offset="1" stop-color="#51333c"/>
+    </linearGradient>
+    <linearGradient id="apricot" x2=".38" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset=".52" stop-color="#ffcf77"/><stop offset="1" stop-color="#ffa15d"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".3" y2="1">
+      <stop stop-color="#edffe7"/><stop offset=".52" stop-color="#a8e7c7"/><stop offset="1" stop-color="#69c7b1"/>
+    </linearGradient>
+    <linearGradient id="ring" x2="1" y2=".2">
+      <stop stop-color="#bd7542"/><stop offset=".4" stop-color="#fff8d8"/><stop offset=".72" stop-color="#ffc567"/><stop offset="1" stop-color="#cd8246"/>
+    </linearGradient>
+    <g id="binder">
+      <circle cy="25" r="5.6" fill="#613731"/>
+      <rect x="-4" y="4" width="8" height="23" rx="4" stroke="#985536" stroke-width="1.5" fill="url(#ring)"/>
+    </g>
+  </defs>
+  <g transform="rotate(-5 50 45)">
+    <path d="M17 76h9m48 0h9" stroke="#5d3940" stroke-width="15" stroke-linecap="round"/>
+    <rect x="4" y="14" width="92" height="64" rx="12" fill="url(#frame)"/>
+    <rect x="9" y="19" width="39" height="54" rx="8" fill="#bd6745"/>
+    <rect x="52" y="19" width="39" height="54" rx="8" fill="#398276"/>
+    <rect x="9" y="17" width="39" height="53" rx="8" fill="url(#apricot)"/>
+    <rect x="52" y="17" width="39" height="53" rx="8" fill="url(#mint)"/>
+    <path d="M11 30v-5q0-6 7-6h21m15 11v-5q0-6 7-6h21" stroke="#fff" opacity=".7" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <use href="#binder" x="28"/><use href="#binder" x="72"/>
+    <path d="M20 40c1-10 18-10 17 0 0 7-14 11-17 19h17" fill="none" stroke="#773934" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m65 40 8-6v25m-7 0h14" fill="none" stroke="#275453" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9 46h39m4 0h39" stroke="#613739" opacity=".19" stroke-width="2"/>
+    <path d="M9 48h39m4 0h39" stroke="#fff" opacity=".45"/>
+  </g>
+</svg>
