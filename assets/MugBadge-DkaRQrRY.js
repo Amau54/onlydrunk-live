@@ -1,0 +1,1 @@
+import{j as t}from"./vendor-react-SGLyOfVL.js";function i({mood:a,size:e=44}){const r=a==="wink"?"logo-mark.png":"mascot/"+a+".webp";return t.jsx("img",{className:"od-clay od-mug-badge",src:"/onlydrunk-live/"+r,alt:"","aria-hidden":"true",draggable:!1,width:e,height:e},a)}export{i as M};
