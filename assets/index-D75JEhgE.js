@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-Bh8opgkz.js","assets/index-I7UfOrCo.js","assets/vendor-react-SGLyOfVL.js","assets/game-catalog-CFeQtB2e.js","assets/index-B4FDqIPg.css"])))=>i.map(i=>d[i]);
+import{d7 as r,a9 as t}from"./index-I7UfOrCo.js";import"./vendor-react-SGLyOfVL.js";import"./game-catalog-CFeQtB2e.js";const _=r("Share",{web:()=>t(()=>import("./web-Bh8opgkz.js"),__vite__mapDeps([0,1,2,3,4])).then(e=>new e.ShareWeb)});export{_ as Share};
