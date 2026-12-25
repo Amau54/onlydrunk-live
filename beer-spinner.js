@@ -257,30 +257,52 @@
         <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
           <defs>
             <path id="beer-spinner-arc" d="M 74 18 C 56 14 38 21 26 35 C 15 48 15 66 23 80 C 33 98 54 107 73 102 C 92 97 104 81 103 63 C 103 56 101 50 98 46"/>
-            <linearGradient id="beer-spinner-liquid" x1="15" y1="20" x2="103" y2="101" gradientUnits="userSpaceOnUse">
-              <stop offset="0" stop-color="#713004"/>
-              <stop offset=".23" stop-color="var(--beer-spinner-amber)"/>
-              <stop offset=".55" stop-color="#ffc14a"/>
-              <stop offset=".73" stop-color="#d86b08"/>
-              <stop offset="1" stop-color="#843804"/>
-            </linearGradient>
+            <radialGradient id="beer-spinner-liquid" cx="60" cy="60" r="52" gradientUnits="userSpaceOnUse">
+              <stop offset=".65" stop-color="#ac4204"/>
+              <stop offset=".692" stop-color="#ffe4a3"/>
+              <stop offset=".724" stop-color="#ea7204"/>
+              <stop offset=".77" stop-color="var(--beer-spinner-amber)"/>
+              <stop offset=".835" stop-color="#ffd338"/>
+              <stop offset=".87" stop-color="#ffb209"/>
+              <stop offset=".92" stop-color="#ec7503"/>
+              <stop offset=".95" stop-color="#ae4402"/>
+              <stop offset=".972" stop-color="#ffefc1"/>
+            </radialGradient>
+            <radialGradient id="beer-bead" cx=".43" cy=".38" r=".63">
+              <stop stop-color="#fff5aa" stop-opacity=".2"/>
+              <stop offset=".59" stop-color="#ffce39" stop-opacity=".45"/>
+              <stop offset=".8" stop-color="#b74a01" stop-opacity=".72"/>
+              <stop offset="1" stop-color="#fff7ca"/>
+            </radialGradient>
+            <pattern id="beer-fizz" width="17" height="19" patternUnits="userSpaceOnUse">
+              <g fill="url(#beer-bead)">
+                <circle cx="3" cy="4" r="1.25"/><circle cx="12" cy="9" r=".96"/>
+                <circle cx="6" cy="16" r=".78"/><circle cx="15" cy="2" r=".62"/>
+              </g>
+              <g fill="#fffbed">
+                <circle cx="2.6" cy="3.5" r=".43"/><circle cx="11.7" cy="8.6" r=".35"/>
+                <circle cx="5.8" cy="15.7" r=".31"/><circle cx="8" cy="6" r=".5"/>
+                <circle cx="4" cy="11" r=".32"/><circle cx="13" cy="14" r=".54"/>
+                <circle cx="9" cy="2" r=".29"/><circle cx="1" cy="13" r=".38"/>
+                <circle cx="10" cy="17" r=".23"/><circle cx="14" cy="15" r=".27"/>
+              </g>
+            </pattern>
             <linearGradient id="beer-spinner-taper" x1="101" y1="50" x2="86" y2="29" gradientUnits="userSpaceOnUse">
               <stop offset="0" stop-color="#f8a11b"/>
               <stop offset="1" stop-color="#ffd071" stop-opacity=".72"/>
             </linearGradient>
-            <clipPath id="beer-spinner-liquid-clip">
+            <mask id="beer-spinner-liquid-clip" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
               <use href="#beer-spinner-arc" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/>
               <path d="M 101 49 C 99 43 96 38 92 34" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-            </clipPath>
+            </mask>
           </defs>
 
           <g class="beer-flow">
             <g class="beer-organic">
               <use href="#beer-spinner-arc" fill="none" stroke="var(--beer-spinner-amber)" stroke-opacity=".13" stroke-width="18" stroke-linecap="round"/>
-              <use href="#beer-spinner-arc" fill="none" stroke="#552103" stroke-opacity=".48" stroke-width="15.5" stroke-linecap="round"/>
+              <use href="#beer-spinner-arc" fill="none" stroke="#a74605" stroke-opacity=".4" stroke-width="14.6" stroke-linecap="round"/>
               <use href="#beer-spinner-arc" fill="none" stroke="url(#beer-spinner-liquid)" stroke-width="12.4" stroke-linecap="round"/>
-              <use href="#beer-spinner-arc" fill="none" stroke="#5e2502" stroke-opacity=".32" stroke-width="5.5" stroke-linecap="round"/>
-              <use href="#beer-spinner-arc" fill="none" stroke="#ffe09a" stroke-opacity=".48" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="8 18 4 25 13 36"/>
+              <use href="#beer-spinner-arc" fill="none" stroke="url(#beer-fizz)" stroke-width="11.8" stroke-linecap="round"/>
 
               <g class="beer-light">
                 <use href="#beer-spinner-arc" fill="none" stroke="#ffd978" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="16 42 6 51 10 78"/>
@@ -288,11 +310,11 @@
 
               <path d="M 101 49 C 99 43 96 38 92 34" fill="none" stroke="url(#beer-spinner-taper)" stroke-width="7" stroke-linecap="round"/>
               <path d="M 92 34 C 90 32 88 30 86 29" fill="none" stroke="#ffc455" stroke-opacity=".78" stroke-width="3.2" stroke-linecap="round"/>
-              <ellipse cx="74" cy="18" rx="8.2" ry="6.5" fill="#d66a08" fill-opacity=".8" transform="rotate(13 74 18)"/>
+              <ellipse cx="74" cy="18" rx="8.2" ry="6.5" fill="url(#beer-bead)" transform="rotate(13 74 18)"/>
               <ellipse cx="72" cy="16.8" rx="4.7" ry="2.1" fill="#ffd16d" fill-opacity=".48" transform="rotate(8 72 16.8)"/>
 
-              <g class="beer-foam">
-                <use href="#beer-spinner-arc" fill="none" stroke="#fff2cf" stroke-width="3.7" stroke-linecap="round" stroke-dasharray="22 20 7 31 15 43 5 36"/>
+              <g class="beer-foam" mask="url(#beer-spinner-liquid-clip)">
+                <circle cx="60" cy="60" r="39" fill="none" stroke="#fff5db" stroke-width="1.7" stroke-linecap="round" stroke-dasharray=".1 2 .3 2 .1 3 .1 2 .1 17 .2 3 .1 2 .1 32"/>
                 <g fill="#fff4d8">
                   <circle cx="25" cy="37" r="2.7"/>
                   <circle cx="20" cy="54" r="2.1"/>
@@ -302,7 +324,7 @@
                 </g>
               </g>
 
-              <g clip-path="url(#beer-spinner-liquid-clip)" fill="#ffe4a0">
+              <g mask="url(#beer-spinner-liquid-clip)" fill="url(#beer-bead)" stroke="#fff8d2" stroke-width=".34">
                 <g class="bubble-cloud bubble-cloud-a">
                   <circle class="beer-bubble" cx="35" cy="28" r="1.45"/>
                   <circle class="beer-bubble" cx="40" cy="96" r="1.7"/>
