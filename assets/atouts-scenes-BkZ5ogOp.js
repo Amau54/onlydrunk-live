@@ -1,0 +1,1 @@
+import{g as n}from"./game-catalog-DFeP1T7n.js";const u={a_dodge_phys:["joue ce défi pour {nom}."]};function i(o,a,s=0){const t=u[o.id];if(!Array.isArray(t)||!a||o.desc!==n("atouts",o.id).desc)return null;let r=0;for(const e of a)r=Math.imul(r,31)+e.charCodeAt(0)>>>0;return t[(r+s)%t.length]}export{u as A,i as a};
