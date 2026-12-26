@@ -1,14 +1,14 @@
 {
-  "_AtoutNotice-BEcqHA5b.js": {
-    "file": "assets/AtoutNotice-BEcqHA5b.js",
+  "_AtoutNotice-D7OCt0EF.js": {
+    "file": "assets/AtoutNotice-D7OCt0EF.js",
     "name": "AtoutNotice",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
       "_atouts-scenes-BIDmwOvB.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_faultLabels-jvIJHyNa.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js",
+      "_EffectRecipients-DLZntQTL.js",
       "_atoutIcon-Biex9_Qy.js"
     ],
     "css": [
@@ -19,30 +19,30 @@
     "file": "assets/AtoutNotice-n0AZmaQc.css",
     "src": "_AtoutNotice-n0AZmaQc.css"
   },
-  "_AtoutSale-BqLEYXO0.css": {
-    "file": "assets/AtoutSale-BqLEYXO0.css",
-    "src": "_AtoutSale-BqLEYXO0.css"
-  },
-  "_AtoutSale-C-nLw8_b.js": {
-    "file": "assets/AtoutSale-C-nLw8_b.js",
+  "_AtoutSale-Bmfu6Aum.js": {
+    "file": "assets/AtoutSale-Bmfu6Aum.js",
     "name": "AtoutSale",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "_recoveryDuels-xYCjmor4.js",
       "index.html",
-      "_softFailure-BkdIUAX0.js",
+      "_softFailure-C3gusXoD.js",
       "_atoutIcon-Biex9_Qy.js"
     ],
     "css": [
       "assets/AtoutSale-BqLEYXO0.css"
     ]
   },
+  "_AtoutSale-BqLEYXO0.css": {
+    "file": "assets/AtoutSale-BqLEYXO0.css",
+    "src": "_AtoutSale-BqLEYXO0.css"
+  },
   "_ChoiceButton-CvOUCLoo.css": {
     "file": "assets/ChoiceButton-CvOUCLoo.css",
     "src": "_ChoiceButton-CvOUCLoo.css"
   },
-  "_ChoiceButton-nwvziDat.js": {
-    "file": "assets/ChoiceButton-nwvziDat.js",
+  "_ChoiceButton-uDwIGEbc.js": {
+    "file": "assets/ChoiceButton-uDwIGEbc.js",
     "name": "ChoiceButton",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
@@ -56,8 +56,8 @@
     "file": "assets/ContentEditor-BCRnFEyh.css",
     "src": "_ContentEditor-BCRnFEyh.css"
   },
-  "_ContentEditor-BTi3DZAt.js": {
-    "file": "assets/ContentEditor-BTi3DZAt.js",
+  "_ContentEditor-DHhdNaXI.js": {
+    "file": "assets/ContentEditor-DHhdNaXI.js",
     "name": "ContentEditor",
     "imports": [
       "src/data/pools.ts",
@@ -65,9 +65,9 @@
       "_game-catalog-Bp_mDnjw.js",
       "_index-BoEUaLsD.js",
       "_index-DviTaLYn.js",
-      "_rouletteGages-C8zkX_Vg.js",
+      "_rouletteGages-DRAqWxdr.js",
       "_vendor-react-SGLyOfVL.js",
-      "_partySettlement-T0axQV9K.js",
+      "_partySettlement-C2gktUyj.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_taboo-data-D8eiXvvn.js"
     ],
@@ -83,25 +83,25 @@
     "file": "assets/DebugMenu-BHWKtrAZ.css",
     "src": "_DebugMenu-BHWKtrAZ.css"
   },
-  "_DebugMenu-Daoh4I5I.js": {
-    "file": "assets/DebugMenu-Daoh4I5I.js",
+  "_DebugMenu-CQ0R8I4S.js": {
+    "file": "assets/DebugMenu-CQ0R8I4S.js",
     "name": "DebugMenu",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_vendor-react-SGLyOfVL.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_instantConsequences-CYMduafs.js",
       "_game-catalog-Bp_mDnjw.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_ContentEditor-BTi3DZAt.js",
-      "_partySettlement-T0axQV9K.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_ContentEditor-DHhdNaXI.js",
+      "_partySettlement-C2gktUyj.js",
       "src/debug/debug-state.ts",
       "_gameThemes-DpHhlcXs.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
-      "_rouletteGages-C8zkX_Vg.js",
+      "_rouletteGages-DRAqWxdr.js",
       "_index-DviTaLYn.js",
       "_index-BoEUaLsD.js",
       "_photoScenes-Q6X_sEEG.js",
@@ -117,8 +117,12 @@
       "assets/DebugMenu-BHWKtrAZ.css"
     ]
   },
-  "_EffectRecipients-BTFh6obV.js": {
-    "file": "assets/EffectRecipients-BTFh6obV.js",
+  "_EffectRecipients-CR1lIOXF.css": {
+    "file": "assets/EffectRecipients-CR1lIOXF.css",
+    "src": "_EffectRecipients-CR1lIOXF.css"
+  },
+  "_EffectRecipients-DLZntQTL.js": {
+    "file": "assets/EffectRecipients-DLZntQTL.js",
     "name": "EffectRecipients",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
@@ -128,12 +132,8 @@
       "assets/EffectRecipients-CR1lIOXF.css"
     ]
   },
-  "_EffectRecipients-CR1lIOXF.css": {
-    "file": "assets/EffectRecipients-CR1lIOXF.css",
-    "src": "_EffectRecipients-CR1lIOXF.css"
-  },
-  "_GageIcon-vZZs7HGU.js": {
-    "file": "assets/GageIcon-vZZs7HGU.js",
+  "_GageIcon-BcmBi4E0.js": {
+    "file": "assets/GageIcon-BcmBi4E0.js",
     "name": "GageIcon",
     "imports": [
       "index.html",
@@ -158,26 +158,26 @@
     "file": "assets/JustePrix-BvTxl65N.css",
     "src": "_JustePrix-BvTxl65N.css"
   },
-  "_JustePrix-GBeIkR1b.js": {
-    "file": "assets/JustePrix-GBeIkR1b.js",
+  "_JustePrix-CWFlquHp.js": {
+    "file": "assets/JustePrix-CWFlquHp.js",
     "name": "JustePrix",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
       "_HandSignal-P-_UNe0Q.js",
-      "_OralVerdict-Ch5Ce_CT.js"
+      "_OralVerdict--h7MKnPl.js"
     ],
     "css": [
       "assets/JustePrix-BvTxl65N.css"
     ]
   },
-  "_OralVerdict-Ch5Ce_CT.js": {
-    "file": "assets/OralVerdict-Ch5Ce_CT.js",
+  "_OralVerdict--h7MKnPl.js": {
+    "file": "assets/OralVerdict--h7MKnPl.js",
     "name": "OralVerdict",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
       "index.html"
     ],
     "css": [
@@ -192,21 +192,21 @@
     "file": "assets/PhotoChallenge-7Yq-IPaR.css",
     "src": "_PhotoChallenge-7Yq-IPaR.css"
   },
-  "_PhotoChallenge-hKumVc-O.js": {
-    "file": "assets/PhotoChallenge-hKumVc-O.js",
+  "_PhotoChallenge-DwIObE-G.js": {
+    "file": "assets/PhotoChallenge-DwIObE-G.js",
     "name": "PhotoChallenge",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "_useDismissableMenu-DYX8ScWG.js",
       "index.html",
       "_photoScenes-Q6X_sEEG.js",
-      "_partySettlement-T0axQV9K.js",
+      "_partySettlement-C2gktUyj.js",
       "_game-catalog-Bp_mDnjw.js",
       "_HandSignal-P-_UNe0Q.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js"
+      "_photo-UOmx116O.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js"
     ],
     "css": [
       "assets/PhotoChallenge-7Yq-IPaR.css"
@@ -215,12 +215,8 @@
       "assets/dos-a-dos-clay-D7NiHjTp.webp"
     ]
   },
-  "_PlayerStatistics-BghJJywJ.css": {
-    "file": "assets/PlayerStatistics-BghJJywJ.css",
-    "src": "_PlayerStatistics-BghJJywJ.css"
-  },
-  "_PlayerStatistics-DDwWlhee.js": {
-    "file": "assets/PlayerStatistics-DDwWlhee.js",
+  "_PlayerStatistics-8xUL90jL.js": {
+    "file": "assets/PlayerStatistics-8xUL90jL.js",
     "name": "PlayerStatistics",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
@@ -230,22 +226,26 @@
       "assets/PlayerStatistics-BghJJywJ.css"
     ]
   },
-  "_RoundRuntime-CP2zYOXf.js": {
-    "file": "assets/RoundRuntime-CP2zYOXf.js",
+  "_PlayerStatistics-BghJJywJ.css": {
+    "file": "assets/PlayerStatistics-BghJJywJ.css",
+    "src": "_PlayerStatistics-BghJJywJ.css"
+  },
+  "_RoundRuntime-DEF7nley.js": {
+    "file": "assets/RoundRuntime-DEF7nley.js",
     "name": "RoundRuntime",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_game-catalog-Bp_mDnjw.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_instantConsequences-CYMduafs.js",
       "_vendor-react-SGLyOfVL.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_PhotoChallenge-hKumVc-O.js",
-      "_oralTable-DJ200125.js",
-      "_partySettlement-T0axQV9K.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_PhotoChallenge-DwIObE-G.js",
+      "_oralTable-4AMZr4k_.js",
+      "_partySettlement-C2gktUyj.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "_recoveryDuels-xYCjmor4.js",
-      "_OralVerdict-Ch5Ce_CT.js",
+      "_OralVerdict--h7MKnPl.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_markdown-BfeIlZc5.js",
       "_pools-normal-FV2CDNz4.js",
@@ -253,14 +253,14 @@
       "_pools-hard-DLmIje13.js",
       "_pools-hot-0p0QLwHT.js",
       "_pools-nsfw-ZjbvI-Di.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_JustePrix-GBeIkR1b.js",
-      "_ChoiceButton-nwvziDat.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_JustePrix-CWFlquHp.js",
+      "_ChoiceButton-uDwIGEbc.js",
+      "_GageIcon-BcmBi4E0.js",
       "_atouts-scenes-BIDmwOvB.js",
       "src/components/AtoutPanel.tsx",
       "_gameThemes-DpHhlcXs.js",
@@ -279,7 +279,7 @@
       "src/games/TerrainDeJeu.tsx",
       "src/games/QuiVeutGagner.tsx",
       "src/games/QuiVeutGagnerHub.tsx",
-      "_WhisperChallenge-l5nGvF-g.js",
+      "_WhisperChallenge-CWUfRz1m.js",
       "src/games/ReflexDuel.tsx",
       "src/games/CasqueHub.tsx",
       "src/games/ThreeCards.tsx",
@@ -296,13 +296,13 @@
     "file": "assets/RoundRuntime-xUQ07gQd.css",
     "src": "_RoundRuntime-xUQ07gQd.css"
   },
-  "_SoftConsequence-B2UKcSQB.js": {
-    "file": "assets/SoftConsequence-B2UKcSQB.js",
+  "_SoftConsequence-DL8LbF7G.js": {
+    "file": "assets/SoftConsequence-DL8LbF7G.js",
     "name": "SoftConsequence",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_softFailure-BkdIUAX0.js"
+      "_softFailure-C3gusXoD.js"
     ],
     "css": [
       "assets/SoftConsequence-SBNGn5QK.css"
@@ -312,18 +312,18 @@
     "file": "assets/SoftConsequence-SBNGn5QK.css",
     "src": "_SoftConsequence-SBNGn5QK.css"
   },
-  "_WhisperChallenge-l5nGvF-g.js": {
-    "file": "assets/WhisperChallenge-l5nGvF-g.js",
+  "_WhisperChallenge-CWUfRz1m.js": {
+    "file": "assets/WhisperChallenge-CWUfRz1m.js",
     "name": "WhisperChallenge",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "index.html",
       "_index-CNvNGZ83.js",
       "node_modules/@capacitor/app-launcher/dist/esm/index.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_partySettlement-T0axQV9K.js"
+      "_partySettlement-C2gktUyj.js"
     ],
     "css": [
       "assets/performance-menus-M_iVFVJb.css"
@@ -363,8 +363,8 @@
     "file": "assets/engine-D9ZzYuTv.js",
     "name": "engine"
   },
-  "_faultLabels-BO3c5Wwc.js": {
-    "file": "assets/faultLabels-BO3c5Wwc.js",
+  "_faultLabels-jvIJHyNa.js": {
+    "file": "assets/faultLabels-jvIJHyNa.js",
     "name": "faultLabels",
     "imports": [
       "index.html",
@@ -400,22 +400,22 @@
       "_game-catalog-Bp_mDnjw.js"
     ]
   },
-  "_insideJokes-CQ-evPkq.js": {
-    "file": "assets/insideJokes-CQ-evPkq.js",
+  "_insideJokes-D0lPz32w.js": {
+    "file": "assets/insideJokes-D0lPz32w.js",
     "name": "insideJokes",
     "imports": [
       "index.html",
-      "_PlayerStatistics-DDwWlhee.js"
+      "_PlayerStatistics-8xUL90jL.js"
     ]
   },
-  "_instantConsequences-CrJkDrmH.js": {
-    "file": "assets/instantConsequences-CrJkDrmH.js",
+  "_instantConsequences-CYMduafs.js": {
+    "file": "assets/instantConsequences-CYMduafs.js",
     "name": "instantConsequences",
     "imports": [
       "index.html",
       "src/data/pools.ts",
       "_bonnes-raisons-data-YA-mVnwb.js",
-      "_partySettlement-T0axQV9K.js"
+      "_partySettlement-C2gktUyj.js"
     ]
   },
   "_markdown-BfeIlZc5.js": {
@@ -429,12 +429,8 @@
     "file": "assets/marketPresentation-DhkRc90b.js",
     "name": "marketPresentation"
   },
-  "_openExternal-BEf02Bzz.css": {
-    "file": "assets/openExternal-BEf02Bzz.css",
-    "src": "_openExternal-BEf02Bzz.css"
-  },
-  "_openExternal-C3cWNxyk.js": {
-    "file": "assets/openExternal-C3cWNxyk.js",
+  "_openExternal-57Su1Sx8.js": {
+    "file": "assets/openExternal-57Su1Sx8.js",
     "name": "openExternal",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
@@ -447,40 +443,44 @@
       "assets/openExternal-BEf02Bzz.css"
     ]
   },
-  "_oralTable-BetrN6Jt.css": {
-    "file": "assets/oralTable-BetrN6Jt.css",
-    "src": "_oralTable-BetrN6Jt.css"
+  "_openExternal-BEf02Bzz.css": {
+    "file": "assets/openExternal-BEf02Bzz.css",
+    "src": "_openExternal-BEf02Bzz.css"
   },
-  "_oralTable-DJ200125.js": {
-    "file": "assets/oralTable-DJ200125.js",
+  "_oralTable-4AMZr4k_.js": {
+    "file": "assets/oralTable-4AMZr4k_.js",
     "name": "oralTable",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js"
+      "_SoftConsequence-DL8LbF7G.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js"
     ],
     "css": [
       "assets/oralTable-BetrN6Jt.css"
     ]
   },
-  "_partySettlement-T0axQV9K.js": {
-    "file": "assets/partySettlement-T0axQV9K.js",
+  "_oralTable-BetrN6Jt.css": {
+    "file": "assets/oralTable-BetrN6Jt.css",
+    "src": "_oralTable-BetrN6Jt.css"
+  },
+  "_partySettlement-C2gktUyj.js": {
+    "file": "assets/partySettlement-C2gktUyj.js",
     "name": "partySettlement",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js"
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js"
     ]
   },
   "_performance-menus-M_iVFVJb.css": {
     "file": "assets/performance-menus-M_iVFVJb.css",
     "src": "_performance-menus-M_iVFVJb.css"
   },
-  "_photo-kuUvdarj.js": {
-    "file": "assets/photo-kuUvdarj.js",
+  "_photo-UOmx116O.js": {
+    "file": "assets/photo-UOmx116O.js",
     "name": "photo",
     "imports": [
       "index.html"
@@ -557,16 +557,16 @@
     "file": "assets/resultEmotion-Bw0agFqa.css",
     "src": "_resultEmotion-Bw0agFqa.css"
   },
-  "_resultEmotion-Cb-Y6KPw.js": {
-    "file": "assets/resultEmotion-Cb-Y6KPw.js",
+  "_resultEmotion-Cbi9lhBk.js": {
+    "file": "assets/resultEmotion-Cbi9lhBk.js",
     "name": "resultEmotion",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_faultLabels-BO3c5Wwc.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js",
+      "_EffectRecipients-DLZntQTL.js",
       "_game-catalog-Bp_mDnjw.js"
     ],
     "dynamicImports": [
@@ -576,8 +576,8 @@
       "assets/resultEmotion-Bw0agFqa.css"
     ]
   },
-  "_rouletteGages-C8zkX_Vg.js": {
-    "file": "assets/rouletteGages-C8zkX_Vg.js",
+  "_rouletteGages-DRAqWxdr.js": {
+    "file": "assets/rouletteGages-DRAqWxdr.js",
     "name": "rouletteGages",
     "imports": [
       "_game-catalog-Bp_mDnjw.js",
@@ -588,8 +588,12 @@
     "file": "assets/round-summary-Db6fUaQj.css",
     "src": "_round-summary-Db6fUaQj.css"
   },
-  "_session-hubs-6hlnbGqG.js": {
-    "file": "assets/session-hubs-6hlnbGqG.js",
+  "_session-hubs-D7nPHhVA.css": {
+    "file": "assets/session-hubs-D7nPHhVA.css",
+    "src": "_session-hubs-D7nPHhVA.css"
+  },
+  "_session-hubs-DOrlMVUk.js": {
+    "file": "assets/session-hubs-DOrlMVUk.js",
     "name": "session-hubs",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
@@ -598,10 +602,6 @@
     "css": [
       "assets/session-hubs-D7nPHhVA.css"
     ]
-  },
-  "_session-hubs-D7nPHhVA.css": {
-    "file": "assets/session-hubs-D7nPHhVA.css",
-    "src": "_session-hubs-D7nPHhVA.css"
   },
   "_session-info-BUB1nUg4.css": {
     "file": "assets/session-info-BUB1nUg4.css",
@@ -615,18 +615,18 @@
     "file": "assets/sessionRoster-s1-78L_-.js",
     "name": "sessionRoster"
   },
-  "_shared-hTZGJYFY.js": {
-    "file": "assets/shared-hTZGJYFY.js",
+  "_shared-DOFYNofZ.js": {
+    "file": "assets/shared-DOFYNofZ.js",
     "name": "shared",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "index.html",
-      "_resultEmotion-Cb-Y6KPw.js"
+      "_resultEmotion-Cbi9lhBk.js"
     ]
   },
-  "_softFailure-BkdIUAX0.js": {
-    "file": "assets/softFailure-BkdIUAX0.js",
+  "_softFailure-C3gusXoD.js": {
+    "file": "assets/softFailure-C3gusXoD.js",
     "name": "softFailure",
     "imports": [
       "index.html"
@@ -654,12 +654,12 @@
       "_vendor-react-SGLyOfVL.js"
     ]
   },
-  "_useGageHistory-CsQhrOyg.js": {
-    "file": "assets/useGageHistory-CsQhrOyg.js",
+  "_useGageHistory-Cf7C0ohR.js": {
+    "file": "assets/useGageHistory-Cf7C0ohR.js",
     "name": "useGageHistory",
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_resultEmotion-Cb-Y6KPw.js",
+      "_resultEmotion-Cbi9lhBk.js",
       "index.html"
     ]
   },
@@ -668,7 +668,7 @@
     "name": "vendor-react"
   },
   "index.html": {
-    "file": "assets/index-CbGUYTmq.js",
+    "file": "assets/index-Cp2UgUDA.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -691,7 +691,7 @@
       "src/components/SessionEventPanel.tsx",
       "src/components/InGamePlayerManager.tsx",
       "src/components/GageLinksPanel.tsx",
-      "_DebugMenu-Daoh4I5I.js",
+      "_DebugMenu-CQ0R8I4S.js",
       "src/debug/DebugInGameFAB.tsx",
       "src/components/SessionModals.tsx",
       "src/components/SessionModals.tsx",
@@ -704,14 +704,14 @@
       "src/pages/RuleExpiryPage.tsx",
       "src/pages/RichSessionRecap.tsx",
       "src/pages/SessionInfoPanel.tsx",
-      "_RoundRuntime-CP2zYOXf.js",
+      "_RoundRuntime-DEF7nley.js",
       "src/components/GameCard.tsx",
       "src/debug/debug-state.ts",
       "src/debug/debug-state.ts",
       "src/cast/CastReceiver.tsx"
     ],
     "css": [
-      "assets/index-C_k0licy.css"
+      "assets/index-Cj1WmJX7.css"
     ],
     "assets": [
       "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
@@ -723,7 +723,7 @@
     ]
   },
   "node_modules/@capacitor/app-launcher/dist/esm/index.js": {
-    "file": "assets/index-CG8Np-iX.js",
+    "file": "assets/index-3zfT0nOB.js",
     "name": "index",
     "src": "node_modules/@capacitor/app-launcher/dist/esm/index.js",
     "isDynamicEntry": true,
@@ -737,7 +737,7 @@
     ]
   },
   "node_modules/@capacitor/app-launcher/dist/esm/web.js": {
-    "file": "assets/web-BEAH33oE.js",
+    "file": "assets/web-gA7mpGoD.js",
     "name": "web",
     "src": "node_modules/@capacitor/app-launcher/dist/esm/web.js",
     "isDynamicEntry": true,
@@ -748,7 +748,7 @@
     ]
   },
   "node_modules/@capacitor/app/dist/esm/web.js": {
-    "file": "assets/web-CiWF6MH0.js",
+    "file": "assets/web-BawYT5tQ.js",
     "name": "web",
     "src": "node_modules/@capacitor/app/dist/esm/web.js",
     "isDynamicEntry": true,
@@ -759,7 +759,7 @@
     ]
   },
   "node_modules/@capacitor/filesystem/dist/esm/index.js": {
-    "file": "assets/index-DVr6l-vu.js",
+    "file": "assets/index-B_Mz9jNY.js",
     "name": "index",
     "src": "node_modules/@capacitor/filesystem/dist/esm/index.js",
     "isDynamicEntry": true,
@@ -773,7 +773,7 @@
     ]
   },
   "node_modules/@capacitor/filesystem/dist/esm/web.js": {
-    "file": "assets/web-DNHI9JwQ.js",
+    "file": "assets/web-NjlrGyj-.js",
     "name": "web",
     "src": "node_modules/@capacitor/filesystem/dist/esm/web.js",
     "isDynamicEntry": true,
@@ -785,7 +785,7 @@
     ]
   },
   "node_modules/@capacitor/share/dist/esm/index.js": {
-    "file": "assets/index-DnwpwkTZ.js",
+    "file": "assets/index-BXFk8RQb.js",
     "name": "index",
     "src": "node_modules/@capacitor/share/dist/esm/index.js",
     "isDynamicEntry": true,
@@ -799,7 +799,7 @@
     ]
   },
   "node_modules/@capacitor/share/dist/esm/web.js": {
-    "file": "assets/web-oFrEqnRb.js",
+    "file": "assets/web-DgidgqTP.js",
     "name": "web",
     "src": "node_modules/@capacitor/share/dist/esm/web.js",
     "isDynamicEntry": true,
@@ -918,7 +918,7 @@
     "src": "src/assets/movement/thinker.webp"
   },
   "src/cast/CastReceiver.tsx": {
-    "file": "assets/CastReceiver-BR4P7dUx.js",
+    "file": "assets/CastReceiver-BLVuxF86.js",
     "name": "CastReceiver",
     "src": "src/cast/CastReceiver.tsx",
     "isDynamicEntry": true,
@@ -932,7 +932,7 @@
     ]
   },
   "src/components/AndroidUpdates.tsx": {
-    "file": "assets/AndroidUpdates-Yi5u1J_4.js",
+    "file": "assets/AndroidUpdates-D7YrDNo_.js",
     "name": "AndroidUpdates",
     "src": "src/components/AndroidUpdates.tsx",
     "isDynamicEntry": true,
@@ -943,21 +943,21 @@
     ]
   },
   "src/components/AtoutPanel.tsx": {
-    "file": "assets/AtoutPanel-BYRWjfzp.js",
+    "file": "assets/AtoutPanel-BReLbWNA.js",
     "name": "AtoutPanel",
     "src": "src/components/AtoutPanel.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_ChoiceButton-nwvziDat.js",
+      "_ChoiceButton-uDwIGEbc.js",
       "index.html",
       "_markdown-BfeIlZc5.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_game-catalog-Bp_mDnjw.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_EffectRecipients-BTFh6obV.js"
+      "_faultLabels-jvIJHyNa.js",
+      "_EffectRecipients-DLZntQTL.js"
     ],
     "css": [
       "assets/AtoutPanel-D0FDOFOB.css",
@@ -965,7 +965,7 @@
     ]
   },
   "src/components/DebugMenu.tsx": {
-    "file": "assets/DebugMenu-D007D9WP.js",
+    "file": "assets/DebugMenu-C2bfS1sf.js",
     "name": "DebugMenu",
     "src": "src/components/DebugMenu.tsx",
     "isDynamicEntry": true,
@@ -979,7 +979,7 @@
     ]
   },
   "src/components/GageLinksPanel.tsx": {
-    "file": "assets/GageLinksPanel-QweFGoXp.js",
+    "file": "assets/GageLinksPanel-C4I_fCDj.js",
     "name": "GageLinksPanel",
     "src": "src/components/GageLinksPanel.tsx",
     "isDynamicEntry": true,
@@ -990,7 +990,7 @@
     ]
   },
   "src/components/GameCard.tsx": {
-    "file": "assets/GameCard-BcmIaYSw.js",
+    "file": "assets/GameCard-BgS4gL4M.js",
     "name": "GameCard",
     "src": "src/components/GameCard.tsx",
     "isDynamicEntry": true,
@@ -998,17 +998,17 @@
       "_vendor-react-SGLyOfVL.js",
       "index.html",
       "_spyTimer-CbGlOGu-.js",
-      "_JustePrix-GBeIkR1b.js",
+      "_JustePrix-CWFlquHp.js",
       "_markdown-BfeIlZc5.js",
-      "_partySettlement-T0axQV9K.js",
+      "_partySettlement-C2gktUyj.js",
       "src/pages/CatalogFilters.tsx",
       "_game-catalog-Bp_mDnjw.js",
       "_HandSignal-P-_UNe0Q.js",
-      "_OralVerdict-Ch5Ce_CT.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_softFailure-BkdIUAX0.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_OralVerdict--h7MKnPl.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_softFailure-C3gusXoD.js",
+      "_faultLabels-jvIJHyNa.js",
       "_gameThemes-DpHhlcXs.js"
     ],
     "css": [
@@ -1016,13 +1016,13 @@
     ]
   },
   "src/components/InGamePlayerManager.tsx": {
-    "file": "assets/InGamePlayerManager-DL_98JGx.js",
+    "file": "assets/InGamePlayerManager-CScOHbEF.js",
     "name": "InGamePlayerManager",
     "src": "src/components/InGamePlayerManager.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_ChoiceButton-nwvziDat.js",
+      "_ChoiceButton-uDwIGEbc.js",
       "index.html",
       "_game-catalog-Bp_mDnjw.js"
     ],
@@ -1031,7 +1031,7 @@
     ]
   },
   "src/components/InGameSessionSettings.tsx": {
-    "file": "assets/InGameSessionSettings-BQ17SORL.js",
+    "file": "assets/InGameSessionSettings-H_zryiNb.js",
     "name": "InGameSessionSettings",
     "src": "src/components/InGameSessionSettings.tsx",
     "isDynamicEntry": true,
@@ -1045,7 +1045,7 @@
     ]
   },
   "src/components/MugMotion.tsx": {
-    "file": "assets/MugMotion-CpAVMBTX.js",
+    "file": "assets/MugMotion-BJuUXspC.js",
     "name": "MugMotion",
     "src": "src/components/MugMotion.tsx",
     "isDynamicEntry": true,
@@ -1056,20 +1056,20 @@
     ]
   },
   "src/components/PersistentRulesTicker.tsx": {
-    "file": "assets/PersistentRulesTicker-CVebXfFS.js",
+    "file": "assets/PersistentRulesTicker-DF4fLnf-.js",
     "name": "PersistentRulesTicker",
     "src": "src/components/PersistentRulesTicker.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "_activeContextText-BlIx6oPr.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_faultLabels-jvIJHyNa.js",
       "index.html",
       "_game-catalog-Bp_mDnjw.js"
     ]
   },
   "src/components/PhaseInfoModal.tsx": {
-    "file": "assets/PhaseInfoModal-Cm7uajuW.js",
+    "file": "assets/PhaseInfoModal-C2iQrXzV.js",
     "name": "PhaseInfoModal",
     "src": "src/components/PhaseInfoModal.tsx",
     "isDynamicEntry": true,
@@ -1080,7 +1080,7 @@
     ]
   },
   "src/components/PhotoAlbumChallenge.tsx": {
-    "file": "assets/PhotoAlbumChallenge-5VavFhh3.js",
+    "file": "assets/PhotoAlbumChallenge-DBCUhTCB.js",
     "name": "PhotoAlbumChallenge",
     "src": "src/components/PhotoAlbumChallenge.tsx",
     "isDynamicEntry": true,
@@ -1088,30 +1088,30 @@
       "_vendor-react-SGLyOfVL.js",
       "index.html",
       "_pools-normal-FV2CDNz4.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "_game-catalog-Bp_mDnjw.js",
       "_taboo-data-D8eiXvvn.js",
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js",
       "_HandSignal-P-_UNe0Q.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js"
+      "_photo-UOmx116O.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js"
     ]
   },
   "src/components/PhotoGallery.tsx": {
-    "file": "assets/PhotoGallery-CvLy2cXE.js",
+    "file": "assets/PhotoGallery-BjWF5q0U.js",
     "name": "PhotoGallery",
     "src": "src/components/PhotoGallery.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_photo-kuUvdarj.js",
+      "_photo-UOmx116O.js",
       "_game-catalog-Bp_mDnjw.js"
     ],
     "css": [
@@ -1119,7 +1119,7 @@
     ]
   },
   "src/components/SessionEventPanel.tsx": {
-    "file": "assets/SessionEventPanel-C2gO_Nky.js",
+    "file": "assets/SessionEventPanel-CrFLTrHD.js",
     "name": "SessionEventPanel",
     "src": "src/components/SessionEventPanel.tsx",
     "isDynamicEntry": true,
@@ -1133,7 +1133,7 @@
     ]
   },
   "src/components/SessionModals.tsx": {
-    "file": "assets/SessionModals-BScP04gr.js",
+    "file": "assets/SessionModals-CKitisyC.js",
     "name": "SessionModals",
     "src": "src/components/SessionModals.tsx",
     "isDynamicEntry": true,
@@ -1147,19 +1147,19 @@
     ]
   },
   "src/components/movement/MovementGuide.tsx": {
-    "file": "assets/MovementGuide-Btk5pHjR.js",
+    "file": "assets/MovementGuide-Da87Ddk6.js",
     "name": "MovementGuide",
     "src": "src/components/movement/MovementGuide.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_resultEmotion-Cb-Y6KPw.js",
+      "_resultEmotion-Cbi9lhBk.js",
       "index.html",
-      "_faultLabels-BO3c5Wwc.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js"
+      "_EffectRecipients-DLZntQTL.js"
     ],
     "css": [
       "assets/MovementGuide-qHgGqnm1.css"
@@ -1206,16 +1206,16 @@
     ]
   },
   "src/debug/DebugInGameFAB.tsx": {
-    "file": "assets/DebugInGameFAB-DZvxOAGH.js",
+    "file": "assets/DebugInGameFAB-sAMtjFQu.js",
     "name": "DebugInGameFAB",
     "src": "src/debug/DebugInGameFAB.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_DebugMenu-Daoh4I5I.js",
+      "_DebugMenu-CQ0R8I4S.js",
       "index.html",
       "_game-catalog-Bp_mDnjw.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_instantConsequences-CYMduafs.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1226,15 +1226,15 @@
       "_pools-quiz-classic-a29uLt-b.js",
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_ContentEditor-BTi3DZAt.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_ContentEditor-DHhdNaXI.js",
       "_index-BoEUaLsD.js",
       "_index-DviTaLYn.js",
-      "_rouletteGages-C8zkX_Vg.js",
+      "_rouletteGages-DRAqWxdr.js",
       "src/debug/debug-state.ts",
       "_gameThemes-DpHhlcXs.js",
       "_photoScenes-Q6X_sEEG.js",
@@ -1242,22 +1242,22 @@
     ]
   },
   "src/debug/LiveTestBar.tsx": {
-    "file": "assets/LiveTestBar-DfGQytNQ.js",
+    "file": "assets/LiveTestBar-OyHkWZgD.js",
     "name": "LiveTestBar",
     "src": "src/debug/LiveTestBar.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_ContentEditor-BTi3DZAt.js",
+      "_ContentEditor-DHhdNaXI.js",
       "src/data/pools.ts",
       "_game-catalog-Bp_mDnjw.js",
       "_index-BoEUaLsD.js",
       "_index-DviTaLYn.js",
-      "_rouletteGages-C8zkX_Vg.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js",
+      "_rouletteGages-DRAqWxdr.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_taboo-data-D8eiXvvn.js",
       "_pools-normal-FV2CDNz4.js",
@@ -1273,20 +1273,20 @@
     ]
   },
   "src/debug/RatingSpecialPreview.tsx": {
-    "file": "assets/RatingSpecialPreview-CElJDaEg.js",
+    "file": "assets/RatingSpecialPreview-B939ZxjJ.js",
     "name": "RatingSpecialPreview",
     "src": "src/debug/RatingSpecialPreview.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "index.html",
-      "_SoftConsequence-B2UKcSQB.js",
+      "_SoftConsequence-DL8LbF7G.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_instantConsequences-CYMduafs.js",
       "src/pages/TurnEndPage.tsx",
       "_recoveryDuels-xYCjmor4.js",
-      "_softFailure-BkdIUAX0.js",
+      "_softFailure-C3gusXoD.js",
       "_atoutIcon-Biex9_Qy.js",
       "_game-catalog-Bp_mDnjw.js",
       "src/data/pools.ts",
@@ -1299,13 +1299,13 @@
       "_pools-quiz-classic-a29uLt-b.js",
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js",
-      "_AtoutNotice-BEcqHA5b.js"
+      "_EffectRecipients-DLZntQTL.js",
+      "_AtoutNotice-D7OCt0EF.js"
     ],
     "css": [
       "assets/RatingSpecialPreview-CPVK0DZS.css",
@@ -1313,27 +1313,27 @@
     ]
   },
   "src/debug/RatingTest.tsx": {
-    "file": "assets/RatingTest-f7RStfWY.js",
+    "file": "assets/RatingTest-DY3reXiI.js",
     "name": "RatingTest",
     "src": "src/debug/RatingTest.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_ContentEditor-BTi3DZAt.js",
+      "_ContentEditor-DHhdNaXI.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_DebugMenu-Daoh4I5I.js",
+      "_DebugMenu-CQ0R8I4S.js",
       "index.html",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_themes-Bb6yAxVa.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_instantConsequences-CYMduafs.js",
       "_taboo-data-D8eiXvvn.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_GageIcon-BcmBi4E0.js",
       "_atouts-scenes-BIDmwOvB.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_softFailure-BkdIUAX0.js",
+      "_softFailure-C3gusXoD.js",
       "_recoveryDuels-xYCjmor4.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
@@ -1341,7 +1341,7 @@
       "_index-DviTaLYn.js",
       "_index-BoEUaLsD.js",
       "src/games/BlindTest.tsx",
-      "_rouletteGages-C8zkX_Vg.js",
+      "_rouletteGages-DRAqWxdr.js",
       "_marketPresentation-DhkRc90b.js",
       "_photoScenes-Q6X_sEEG.js",
       "_photoDuel-BkvsZw1d.js",
@@ -1353,14 +1353,14 @@
       "_pools-party-P-UZETO4.js",
       "_pools-quiz-classic-a29uLt-b.js",
       "_pools-quiz-themes-Cfj94t68.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
       "_blindtest-data-DxgWmPmN.js",
-      "_OralVerdict-Ch5Ce_CT.js"
+      "_OralVerdict--h7MKnPl.js"
     ]
   },
   "src/debug/debug-state.ts": {
-    "file": "assets/debug-state-DUtdAxG1.js",
+    "file": "assets/debug-state-iTCT0U63.js",
     "name": "debug-state",
     "src": "src/debug/debug-state.ts",
     "isDynamicEntry": true,
@@ -1371,22 +1371,22 @@
     ]
   },
   "src/games/BlindTest.tsx": {
-    "file": "assets/BlindTest-CTc_e5yt.js",
+    "file": "assets/BlindTest-Ce9dBtZX.js",
     "name": "BlindTest",
     "src": "src/games/BlindTest.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_instantConsequences-CYMduafs.js",
       "index.html",
       "_blindtest-data-DxgWmPmN.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_OralVerdict-Ch5Ce_CT.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_OralVerdict--h7MKnPl.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1403,57 +1403,57 @@
     ]
   },
   "src/games/CasqueHub.tsx": {
-    "file": "assets/CasqueHub-D8vyaFFT.js",
+    "file": "assets/CasqueHub-DiuEDL4I.js",
     "name": "CasqueHub",
     "src": "src/games/CasqueHub.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_WhisperChallenge-l5nGvF-g.js",
+      "_WhisperChallenge-CWUfRz1m.js",
       "index.html",
-      "_session-hubs-6hlnbGqG.js",
+      "_session-hubs-DOrlMVUk.js",
       "_sessionRoster-s1-78L_-.js",
       "_index-CNvNGZ83.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "_game-catalog-Bp_mDnjw.js",
       "node_modules/@capacitor/app-launcher/dist/esm/index.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js",
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
       "_HandSignal-P-_UNe0Q.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js"
+      "_photo-UOmx116O.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js"
     ],
     "css": [
       "assets/performance-menus-M_iVFVJb.css"
     ]
   },
   "src/games/KaraokeGame.tsx": {
-    "file": "assets/KaraokeGame-DN9tN0VA.js",
+    "file": "assets/KaraokeGame-E-sskgHn.js",
     "name": "KaraokeGame",
     "src": "src/games/KaraokeGame.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_ChoiceButton-nwvziDat.js",
-      "_OralVerdict-Ch5Ce_CT.js",
-      "_oralTable-DJ200125.js",
-      "_RoundRuntime-CP2zYOXf.js",
+      "_ChoiceButton-uDwIGEbc.js",
+      "_OralVerdict--h7MKnPl.js",
+      "_oralTable-4AMZr4k_.js",
+      "_RoundRuntime-DEF7nley.js",
       "index.html",
-      "_openExternal-C3cWNxyk.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_openExternal-57Su1Sx8.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "_game-catalog-Bp_mDnjw.js",
       "_index-DviTaLYn.js",
-      "_shared-hTZGJYFY.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_shared-DOFYNofZ.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_instantConsequences-CYMduafs.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1465,16 +1465,16 @@
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "_recoveryDuels-xYCjmor4.js",
       "_atoutIcon-Biex9_Qy.js",
       "_markdown-BfeIlZc5.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_EffectRecipients-BTFh6obV.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_EffectRecipients-DLZntQTL.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_JustePrix-GBeIkR1b.js",
+      "_JustePrix-CWFlquHp.js",
       "_HandSignal-P-_UNe0Q.js",
       "src/components/AtoutPanel.tsx",
       "_gameThemes-DpHhlcXs.js",
@@ -1483,7 +1483,7 @@
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js"
+      "_photo-UOmx116O.js"
     ],
     "css": [
       "assets/performance-menus-M_iVFVJb.css",
@@ -1491,32 +1491,32 @@
     ]
   },
   "src/games/LePrompteur.tsx": {
-    "file": "assets/LePrompteur-DQq2gX7K.js",
+    "file": "assets/LePrompteur-C9Lq6m9i.js",
     "name": "LePrompteur",
     "src": "src/games/LePrompteur.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_PhotoChallenge-hKumVc-O.js",
-      "_resultEmotion-Cb-Y6KPw.js",
+      "_PhotoChallenge-DwIObE-G.js",
+      "_resultEmotion-Cbi9lhBk.js",
       "_index-BoEUaLsD.js",
       "_engine-D9ZzYuTv.js",
-      "_shared-hTZGJYFY.js",
+      "_shared-DOFYNofZ.js",
       "_game-catalog-Bp_mDnjw.js",
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js",
       "_HandSignal-P-_UNe0Q.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_photo-UOmx116O.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js"
+      "_EffectRecipients-DLZntQTL.js"
     ],
     "css": [
       "assets/LePrompteur-HJetiRCG.css",
@@ -1524,7 +1524,7 @@
     ]
   },
   "src/games/MarcheNoir.tsx": {
-    "file": "assets/MarcheNoir-DSKMctwx.js",
+    "file": "assets/MarcheNoir-RSQL3ps3.js",
     "name": "MarcheNoir",
     "src": "src/games/MarcheNoir.tsx",
     "isDynamicEntry": true,
@@ -1539,23 +1539,23 @@
     ]
   },
   "src/games/QuiVeutGagner.tsx": {
-    "file": "assets/QuiVeutGagner-PEHo1xdC.js",
+    "file": "assets/QuiVeutGagner-DRcOjoBW.js",
     "name": "QuiVeutGagner",
     "src": "src/games/QuiVeutGagner.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_oralTable-DJ200125.js",
+      "_oralTable-4AMZr4k_.js",
       "index.html",
-      "_RoundRuntime-CP2zYOXf.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_RoundRuntime-DEF7nley.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "_themes-Bb6yAxVa.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_instantConsequences-CYMduafs.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1567,19 +1567,19 @@
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "_recoveryDuels-xYCjmor4.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_OralVerdict-Ch5Ce_CT.js",
+      "_OralVerdict--h7MKnPl.js",
       "_markdown-BfeIlZc5.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_EffectRecipients-BTFh6obV.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_EffectRecipients-DLZntQTL.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_JustePrix-GBeIkR1b.js",
+      "_JustePrix-CWFlquHp.js",
       "_HandSignal-P-_UNe0Q.js",
-      "_ChoiceButton-nwvziDat.js",
+      "_ChoiceButton-uDwIGEbc.js",
       "src/components/AtoutPanel.tsx",
       "_gameThemes-DpHhlcXs.js",
       "_spyTimer-CbGlOGu-.js",
@@ -1587,33 +1587,33 @@
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js"
+      "_photo-UOmx116O.js"
     ],
     "css": [
       "assets/session-info-BUB1nUg4.css"
     ]
   },
   "src/games/QuiVeutGagnerHub.tsx": {
-    "file": "assets/QuiVeutGagnerHub-I9YhOHPZ.js",
+    "file": "assets/QuiVeutGagnerHub-DAKNTS7E.js",
     "name": "QuiVeutGagnerHub",
     "src": "src/games/QuiVeutGagnerHub.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_session-hubs-6hlnbGqG.js",
+      "_session-hubs-DOrlMVUk.js",
       "_sessionRoster-s1-78L_-.js",
       "index.html",
       "_themes-Bb6yAxVa.js",
       "src/games/QuiVeutGagner.tsx",
-      "_PhotoChallenge-hKumVc-O.js",
-      "_RoundRuntime-CP2zYOXf.js",
+      "_PhotoChallenge-DwIObE-G.js",
+      "_RoundRuntime-DEF7nley.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_instantConsequences-CYMduafs.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1625,19 +1625,19 @@
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "_recoveryDuels-xYCjmor4.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_OralVerdict-Ch5Ce_CT.js",
+      "_OralVerdict--h7MKnPl.js",
       "_markdown-BfeIlZc5.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_EffectRecipients-BTFh6obV.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_EffectRecipients-DLZntQTL.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_JustePrix-GBeIkR1b.js",
+      "_JustePrix-CWFlquHp.js",
       "_HandSignal-P-_UNe0Q.js",
-      "_ChoiceButton-nwvziDat.js",
+      "_ChoiceButton-uDwIGEbc.js",
       "src/components/AtoutPanel.tsx",
       "_gameThemes-DpHhlcXs.js",
       "_spyTimer-CbGlOGu-.js",
@@ -1645,34 +1645,34 @@
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js"
+      "_photo-UOmx116O.js"
     ],
     "css": [
       "assets/session-info-BUB1nUg4.css"
     ]
   },
   "src/games/ReflexDuel.tsx": {
-    "file": "assets/ReflexDuel-Cr2vVZqK.js",
+    "file": "assets/ReflexDuel-TnPbGPc8.js",
     "name": "ReflexDuel",
     "src": "src/games/ReflexDuel.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "index.html",
-      "_RoundRuntime-CP2zYOXf.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
+      "_RoundRuntime-DEF7nley.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_softFailure-BkdIUAX0.js",
+      "_softFailure-C3gusXoD.js",
       "_HandSignal-P-_UNe0Q.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_photo-UOmx116O.js",
+      "_instantConsequences-CYMduafs.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1684,18 +1684,18 @@
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "_recoveryDuels-xYCjmor4.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_OralVerdict-Ch5Ce_CT.js",
+      "_OralVerdict--h7MKnPl.js",
       "_markdown-BfeIlZc5.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_EffectRecipients-BTFh6obV.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_EffectRecipients-DLZntQTL.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_JustePrix-GBeIkR1b.js",
-      "_ChoiceButton-nwvziDat.js",
+      "_JustePrix-CWFlquHp.js",
+      "_ChoiceButton-uDwIGEbc.js",
       "src/components/AtoutPanel.tsx",
       "_gameThemes-DpHhlcXs.js",
       "_spyTimer-CbGlOGu-.js",
@@ -1707,20 +1707,20 @@
     ]
   },
   "src/games/RougeOuNoir.tsx": {
-    "file": "assets/RougeOuNoir-yRI5jAwF.js",
+    "file": "assets/RougeOuNoir-CsiZsS-4.js",
     "name": "RougeOuNoir",
     "src": "src/games/RougeOuNoir.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_instantConsequences-CYMduafs.js",
       "index.html",
       "_game-catalog-Bp_mDnjw.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1737,23 +1737,23 @@
     ]
   },
   "src/games/Roulette.tsx": {
-    "file": "assets/Roulette-CiZQXqik.js",
+    "file": "assets/Roulette-G-8fAHMB.js",
     "name": "Roulette",
     "src": "src/games/Roulette.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_instantConsequences-CrJkDrmH.js",
-      "_useGageHistory-CsQhrOyg.js",
-      "_resultEmotion-Cb-Y6KPw.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_instantConsequences-CYMduafs.js",
+      "_useGageHistory-Cf7C0ohR.js",
+      "_resultEmotion-Cbi9lhBk.js",
       "index.html",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_rouletteGages-C8zkX_Vg.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_rouletteGages-DRAqWxdr.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
       "_game-catalog-Bp_mDnjw.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
@@ -1765,16 +1765,16 @@
       "_pools-quiz-classic-a29uLt-b.js",
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js"
+      "_EffectRecipients-DLZntQTL.js"
     ],
     "css": [
       "assets/Roulette-CfRX7kEN.css"
     ]
   },
   "src/games/SpyHub.tsx": {
-    "file": "assets/SpyHub-CQ6RNhih.js",
+    "file": "assets/SpyHub-DFU9ycZ_.js",
     "name": "SpyHub",
     "src": "src/games/SpyHub.tsx",
     "isDynamicEntry": true,
@@ -1790,14 +1790,14 @@
     ]
   },
   "src/games/TerrainDeJeu.tsx": {
-    "file": "assets/TerrainDeJeu-YMImrusS.js",
+    "file": "assets/TerrainDeJeu-DPEUH0TA.js",
     "name": "TerrainDeJeu",
     "src": "src/games/TerrainDeJeu.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_instantConsequences-CrJkDrmH.js",
-      "_resultEmotion-Cb-Y6KPw.js",
+      "_instantConsequences-CYMduafs.js",
+      "_resultEmotion-Cbi9lhBk.js",
       "index.html",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
@@ -1810,36 +1810,36 @@
       "_pools-quiz-classic-a29uLt-b.js",
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
-      "_softFailure-BkdIUAX0.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
+      "_softFailure-C3gusXoD.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js"
+      "_EffectRecipients-DLZntQTL.js"
     ],
     "css": [
       "assets/TerrainDeJeu-BK7SKiSi.css"
     ]
   },
   "src/games/ThreeCards.tsx": {
-    "file": "assets/ThreeCards-BEdrfHqR.js",
+    "file": "assets/ThreeCards-CVA-aNoD.js",
     "name": "ThreeCards",
     "src": "src/games/ThreeCards.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_rouletteGages-C8zkX_Vg.js",
+      "_rouletteGages-DRAqWxdr.js",
       "index.html",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_instantConsequences-CrJkDrmH.js",
-      "_useGageHistory-CsQhrOyg.js",
-      "_resultEmotion-Cb-Y6KPw.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_instantConsequences-CYMduafs.js",
+      "_useGageHistory-Cf7C0ohR.js",
+      "_resultEmotion-Cbi9lhBk.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1850,41 +1850,41 @@
       "_pools-quiz-classic-a29uLt-b.js",
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_GageIcon-BcmBi4E0.js",
       "_markdown-BfeIlZc5.js",
-      "_EffectRecipients-BTFh6obV.js"
+      "_EffectRecipients-DLZntQTL.js"
     ],
     "css": [
       "assets/ThreeCards-BXs4enBz.css"
     ]
   },
   "src/games/VideoPerf.tsx": {
-    "file": "assets/VideoPerf-CmP_eSFp.js",
+    "file": "assets/VideoPerf-DEtVPN1h.js",
     "name": "VideoPerf",
     "src": "src/games/VideoPerf.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_ChoiceButton-nwvziDat.js",
-      "_OralVerdict-Ch5Ce_CT.js",
+      "_ChoiceButton-uDwIGEbc.js",
+      "_OralVerdict--h7MKnPl.js",
       "index.html",
-      "_openExternal-C3cWNxyk.js",
-      "_PhotoChallenge-hKumVc-O.js",
+      "_openExternal-57Su1Sx8.js",
+      "_PhotoChallenge-DwIObE-G.js",
       "_game-catalog-Bp_mDnjw.js",
-      "_RoundRuntime-CP2zYOXf.js",
+      "_RoundRuntime-DEF7nley.js",
       "_engine-D9ZzYuTv.js",
-      "_shared-hTZGJYFY.js",
-      "_oralTable-DJ200125.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_softFailure-BkdIUAX0.js",
-      "_partySettlement-T0axQV9K.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_shared-DOFYNofZ.js",
+      "_oralTable-4AMZr4k_.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_softFailure-C3gusXoD.js",
+      "_partySettlement-C2gktUyj.js",
+      "_faultLabels-jvIJHyNa.js",
       "_useDismissableMenu-DYX8ScWG.js",
       "_photoScenes-Q6X_sEEG.js",
       "_HandSignal-P-_UNe0Q.js",
       "_photoDuel-BkvsZw1d.js",
-      "_photo-kuUvdarj.js",
-      "_instantConsequences-CrJkDrmH.js",
+      "_photo-UOmx116O.js",
+      "_instantConsequences-CYMduafs.js",
       "src/data/pools.ts",
       "_pools-normal-FV2CDNz4.js",
       "_taboo-data-D8eiXvvn.js",
@@ -1896,16 +1896,16 @@
       "_pools-quiz-themes-Cfj94t68.js",
       "_bonnes-raisons-data-YA-mVnwb.js",
       "_bonnesExcusesThemes-DEATHP_4.js",
-      "_AtoutSale-C-nLw8_b.js",
+      "_AtoutSale-Bmfu6Aum.js",
       "_recoveryDuels-xYCjmor4.js",
       "_atoutIcon-Biex9_Qy.js",
       "_markdown-BfeIlZc5.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_GageIcon-vZZs7HGU.js",
-      "_EffectRecipients-BTFh6obV.js",
-      "_AtoutNotice-BEcqHA5b.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_GageIcon-BcmBi4E0.js",
+      "_EffectRecipients-DLZntQTL.js",
+      "_AtoutNotice-D7OCt0EF.js",
       "_atouts-scenes-BIDmwOvB.js",
-      "_JustePrix-GBeIkR1b.js",
+      "_JustePrix-CWFlquHp.js",
       "src/components/AtoutPanel.tsx",
       "_gameThemes-DpHhlcXs.js",
       "_spyTimer-CbGlOGu-.js",
@@ -1917,7 +1917,7 @@
     ]
   },
   "src/pages/CatalogFilters.tsx": {
-    "file": "assets/CatalogFilters-Dg6BxS5f.js",
+    "file": "assets/CatalogFilters-jKL4cMCm.js",
     "name": "CatalogFilters",
     "src": "src/pages/CatalogFilters.tsx",
     "isDynamicEntry": true,
@@ -1932,14 +1932,14 @@
     ]
   },
   "src/pages/EveningArchives.tsx": {
-    "file": "assets/EveningArchives-C7pgSfZz.js",
+    "file": "assets/EveningArchives-Cp9KTrg0.js",
     "name": "EveningArchives",
     "src": "src/pages/EveningArchives.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_PlayerStatistics-DDwWlhee.js",
+      "_PlayerStatistics-8xUL90jL.js",
       "_game-catalog-Bp_mDnjw.js"
     ],
     "css": [
@@ -1947,15 +1947,15 @@
     ]
   },
   "src/pages/RichSessionRecap.tsx": {
-    "file": "assets/RichSessionRecap-CBMoZzre.js",
+    "file": "assets/RichSessionRecap-IPjkOhsS.js",
     "name": "RichSessionRecap",
     "src": "src/pages/RichSessionRecap.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_PlayerStatistics-DDwWlhee.js",
+      "_PlayerStatistics-8xUL90jL.js",
       "index.html",
-      "_insideJokes-CQ-evPkq.js",
+      "_insideJokes-D0lPz32w.js",
       "_game-catalog-Bp_mDnjw.js"
     ],
     "css": [
@@ -1963,7 +1963,7 @@
     ]
   },
   "src/pages/RuleExpiryPage.tsx": {
-    "file": "assets/RuleExpiryPage-YpL1A8Zf.js",
+    "file": "assets/RuleExpiryPage-Bwlo6sKJ.js",
     "name": "RuleExpiryPage",
     "src": "src/pages/RuleExpiryPage.tsx",
     "isDynamicEntry": true,
@@ -1978,19 +1978,19 @@
     ]
   },
   "src/pages/SessionInfoPanel.tsx": {
-    "file": "assets/SessionInfoPanel-y-6oiLHY.js",
+    "file": "assets/SessionInfoPanel-BXZHgcHW.js",
     "name": "SessionInfoPanel",
     "src": "src/pages/SessionInfoPanel.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
       "index.html",
-      "_ChoiceButton-nwvziDat.js",
-      "_PlayerStatistics-DDwWlhee.js",
-      "_insideJokes-CQ-evPkq.js",
-      "_faultLabels-BO3c5Wwc.js",
+      "_ChoiceButton-uDwIGEbc.js",
+      "_PlayerStatistics-8xUL90jL.js",
+      "_insideJokes-D0lPz32w.js",
+      "_faultLabels-jvIJHyNa.js",
       "_activeContextText-BlIx6oPr.js",
-      "_EffectRecipients-BTFh6obV.js",
+      "_EffectRecipients-DLZntQTL.js",
       "src/components/InGamePlayerManager.tsx",
       "_game-catalog-Bp_mDnjw.js"
     ],
@@ -2000,24 +2000,24 @@
     ]
   },
   "src/pages/TurnEndPage.tsx": {
-    "file": "assets/TurnEndPage-_-xgWWqt.js",
+    "file": "assets/TurnEndPage-CO7iRlaE.js",
     "name": "TurnEndPage",
     "src": "src/pages/TurnEndPage.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-SGLyOfVL.js",
-      "_resultEmotion-Cb-Y6KPw.js",
-      "_AtoutNotice-BEcqHA5b.js",
-      "_SoftConsequence-B2UKcSQB.js",
-      "_EffectRecipients-BTFh6obV.js",
+      "_resultEmotion-Cbi9lhBk.js",
+      "_AtoutNotice-D7OCt0EF.js",
+      "_SoftConsequence-DL8LbF7G.js",
+      "_EffectRecipients-DLZntQTL.js",
       "index.html",
-      "_faultLabels-BO3c5Wwc.js",
+      "_faultLabels-jvIJHyNa.js",
       "_markdown-BfeIlZc5.js",
-      "_GageIcon-vZZs7HGU.js",
+      "_GageIcon-BcmBi4E0.js",
       "_game-catalog-Bp_mDnjw.js",
       "_atouts-scenes-BIDmwOvB.js",
       "_atoutIcon-Biex9_Qy.js",
-      "_softFailure-BkdIUAX0.js"
+      "_softFailure-C3gusXoD.js"
     ],
     "css": [
       "assets/round-summary-Db6fUaQj.css"
